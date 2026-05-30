@@ -1,0 +1,3 @@
+**/*.pem
+**/client_assertion.txt
+**/config.json

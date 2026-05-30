@@ -1,0 +1,2281 @@
+2026-03-06 16:00:26,902 - INFO - Getting Jamf API token...
+2026-03-06 16:00:27,558 - INFO - Getting computers from Jamf for page 0...
+2026-03-06 16:00:28,586 - INFO - Response code: 200
+2026-03-06 16:00:28,598 - INFO - total computers api: 483
+2026-03-06 16:00:28,598 - INFO - total computers array: 483
+2026-03-06 16:00:28,598 - INFO - Getting computers from AW for page 0...
+2026-03-06 16:00:28,850 - INFO - Response code: 200
+2026-03-06 16:00:28,863 - INFO - Getting computers from AW for page 1...
+2026-03-06 16:00:29,103 - INFO - Response code: 200
+2026-03-06 16:00:29,117 - INFO - Getting computers from AW for page 2...
+2026-03-06 16:00:29,381 - INFO - Response code: 200
+2026-03-06 16:00:29,396 - INFO - Getting computers from AW for page 3...
+2026-03-06 16:00:29,627 - INFO - Response code: 200
+2026-03-06 16:00:29,641 - INFO - Getting computers from AW for page 4...
+2026-03-06 16:00:29,882 - INFO - Response code: 200
+2026-03-06 16:00:29,896 - INFO - Getting computers from AW for page 5...
+2026-03-06 16:00:30,145 - INFO - Response code: 200
+2026-03-06 16:00:30,159 - INFO - Getting computers from AW for page 6...
+2026-03-06 16:00:30,403 - INFO - Response code: 200
+2026-03-06 16:00:30,417 - INFO - Getting computers from AW for page 7...
+2026-03-06 16:00:30,660 - INFO - Response code: 200
+2026-03-06 16:00:30,674 - INFO - Getting computers from AW for page 8...
+2026-03-06 16:00:30,937 - INFO - Response code: 200
+2026-03-06 16:00:30,950 - INFO - Getting computers from AW for page 9...
+2026-03-06 16:00:31,129 - INFO - Response code: 200
+2026-03-06 16:00:31,131 - INFO - total computers api: 4538
+2026-03-06 16:00:31,131 - INFO - total computers array: 4528
+2026-03-06 16:00:31,132 - INFO - 
+
+2026-03-06 16:00:31,132 - INFO - Working on computer C02G90U6Q6L6...
+2026-03-06 16:00:31,134 - INFO - Computer C02G90U6Q6L6 was enrolled in Jamf on 2026-03-06 14:12:10.405000-07:00. This is greater than the AW enrollment datetime of 2024-06-28 19:43:28.687000-06:00 for AW ID 56585. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,134 - INFO - 
+
+2026-03-06 16:00:31,134 - INFO - Working on computer C02G90T1Q6L6...
+2026-03-06 16:00:31,134 - INFO - Computer C02G90T1Q6L6 was enrolled in Jamf on 2026-03-06 14:03:46.359000-07:00. This is greater than the AW enrollment datetime of 2024-06-27 17:39:01.187000-06:00 for AW ID 56598. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,134 - INFO - 
+
+2026-03-06 16:00:31,134 - INFO - Working on computer C02FF6NDQ6L7...
+2026-03-06 16:00:31,134 - INFO - Computer C02FF6NDQ6L7 was enrolled in Jamf on 2026-03-06 12:46:30.871000-07:00. This is greater than the AW enrollment datetime of 2024-04-17 18:28:16.790000-06:00 for AW ID 54225. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,134 - INFO - 
+
+2026-03-06 16:00:31,134 - INFO - Working on computer C02HC00AQ6L6...
+2026-03-06 16:00:31,134 - INFO - Computer C02HC00AQ6L6 was enrolled in Jamf on 2026-03-06 12:31:20.923000-07:00. This is greater than the AW enrollment datetime of 2025-05-20 14:53:19.383000-06:00 for AW ID 70655. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,135 - INFO - 
+
+2026-03-06 16:00:31,135 - INFO - Working on computer C02FGHQ1Q6L7...
+2026-03-06 16:00:31,135 - INFO - Computer C02FGHQ1Q6L7 was enrolled in Jamf on 2026-03-06 12:24:37.731000-07:00. This is greater than the AW enrollment datetime of 2025-05-09 15:13:40.467000-06:00 for AW ID 54268. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,135 - INFO - 
+
+2026-03-06 16:00:31,135 - INFO - Working on computer C02FF6MLQ6L7...
+2026-03-06 16:00:31,135 - INFO - Computer C02FF6MLQ6L7 was enrolled in Jamf on 2026-03-06 12:16:04.827000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 15:13:14.850000-06:00 for AW ID 54247. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,135 - INFO - 
+
+2026-03-06 16:00:31,135 - INFO - Working on computer C02GN12GQ05G...
+2026-03-06 16:00:31,135 - INFO - Computer C02GN12GQ05G was enrolled in Jamf on 2026-03-06 12:03:22.608000-07:00. This is greater than the AW enrollment datetime of 2023-01-09 19:05:29.707000-07:00 for AW ID 67644. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,135 - INFO - 
+
+2026-03-06 16:00:31,135 - INFO - Working on computer C02FF6NWQ6L7...
+2026-03-06 16:00:31,135 - INFO - Computer C02FF6NWQ6L7 was enrolled in Jamf on 2026-03-06 11:58:57.736000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 13:28:31.300000-06:00 for AW ID 54241. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,135 - INFO - 
+
+2026-03-06 16:00:31,135 - INFO - Working on computer C02FK010Q05G...
+2026-03-06 16:00:31,135 - INFO - Computer C02FK010Q05G was enrolled in Jamf on 2026-03-06 11:56:03.785000-07:00. This is greater than the AW enrollment datetime of 2021-06-02 15:54:45.880000-06:00 for AW ID 54931. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,135 - INFO - 
+
+2026-03-06 16:00:31,135 - INFO - Working on computer C02FF6LWQ6L7...
+2026-03-06 16:00:31,135 - INFO - Computer C02FF6LWQ6L7 was enrolled in Jamf on 2026-03-06 11:52:02.782000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 19:30:36.270000-06:00 for AW ID 54269. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,136 - INFO - 
+
+2026-03-06 16:00:31,136 - INFO - Working on computer C02FF6LQQ6L7...
+2026-03-06 16:00:31,136 - INFO - Computer C02FF6LQQ6L7 was enrolled in Jamf on 2026-03-06 11:46:36.221000-07:00. This is greater than the AW enrollment datetime of 2025-01-24 15:35:17.670000-07:00 for AW ID 54261. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,136 - INFO - 
+
+2026-03-06 16:00:31,136 - INFO - Working on computer C02FF6LZQ6L7...
+2026-03-06 16:00:31,136 - INFO - Computer C02FF6LZQ6L7 was enrolled in Jamf on 2026-03-06 11:42:30.377000-07:00. This is greater than the AW enrollment datetime of 2024-02-02 19:22:12.397000-07:00 for AW ID 70360. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,136 - INFO - Computer C02FF6LZQ6L7 was enrolled in Jamf on 2026-03-06 11:42:30.377000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 18:18:02.870000-06:00 for AW ID 54263. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,136 - INFO - 
+
+2026-03-06 16:00:31,136 - INFO - Working on computer C02HC005Q6L6...
+2026-03-06 16:00:31,136 - INFO - Computer C02HC005Q6L6 was enrolled in Jamf on 2026-03-06 11:35:18.703000-07:00. This is greater than the AW enrollment datetime of 2024-09-19 20:16:41.870000-06:00 for AW ID 71176. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,136 - INFO - 
+
+2026-03-06 16:00:31,136 - INFO - Working on computer C02H70KGQ05G...
+2026-03-06 16:00:31,136 - INFO - Computer C02H70KGQ05G was enrolled in Jamf on 2026-03-06 11:32:50.091000-07:00. This is greater than the AW enrollment datetime of 2024-08-12 21:45:12.997000-06:00 for AW ID 70905. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,136 - INFO - 
+
+2026-03-06 16:00:31,136 - INFO - Working on computer C02FF6M2Q6L7...
+2026-03-06 16:00:31,136 - INFO - Computer C02FF6M2Q6L7 was enrolled in Jamf on 2026-03-06 11:28:04.650000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 13:28:52.353000-06:00 for AW ID 54242. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,136 - INFO - 
+
+2026-03-06 16:00:31,136 - INFO - Working on computer H4TG7176Q6X2...
+2026-03-06 16:00:31,136 - INFO - Computer H4TG7176Q6X2 was enrolled in Jamf on 2026-03-06 11:27:47.976000-07:00. This is greater than the AW enrollment datetime of 2021-10-13 14:20:51.257000-06:00 for AW ID 56811. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,136 - INFO - 
+
+2026-03-06 16:00:31,137 - INFO - Working on computer C02FK00AQ05G...
+2026-03-06 16:00:31,137 - INFO - Computer C02FK00AQ05G was enrolled in Jamf on 2026-03-06 11:26:51.372000-07:00. This is greater than the AW enrollment datetime of 2021-06-03 19:21:48.730000-06:00 for AW ID 54987. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,137 - INFO - 
+
+2026-03-06 16:00:31,137 - INFO - Working on computer C02FGHRRQ6L7...
+2026-03-06 16:00:31,137 - INFO - Computer C02FGHRRQ6L7 was enrolled in Jamf on 2026-03-06 11:12:03.190000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 17:04:35.833000-06:00 for AW ID 54259. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,137 - INFO - 
+
+2026-03-06 16:00:31,137 - INFO - Working on computer C02GN12JQ05G...
+2026-03-06 16:00:31,137 - INFO - Computer C02GN12JQ05G was enrolled in Jamf on 2026-03-06 11:06:34.006000-07:00. This is greater than the AW enrollment datetime of 2021-11-22 17:07:22.747000-07:00 for AW ID 57294. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,137 - INFO - 
+
+2026-03-06 16:00:31,137 - INFO - Working on computer C02FK00GQ05G...
+2026-03-06 16:00:31,137 - INFO - Computer C02FK00GQ05G was enrolled in Jamf on 2026-03-06 11:03:48.354000-07:00. This is greater than the AW enrollment datetime of 2023-03-02 18:10:53.943000-07:00 for AW ID 54985. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,137 - INFO - 
+
+2026-03-06 16:00:31,137 - INFO - Working on computer C02FF6P8Q6L7...
+2026-03-06 16:00:31,137 - INFO - Computer C02FF6P8Q6L7 was enrolled in Jamf on 2026-03-06 11:01:23.056000-07:00. This is greater than the AW enrollment datetime of 2023-11-13 19:25:37.297000-07:00 for AW ID 54246. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,137 - INFO - 
+
+2026-03-06 16:00:31,137 - INFO - Working on computer C02FF6MRQ6L7...
+2026-03-06 16:00:31,137 - INFO - Computer C02FF6MRQ6L7 was enrolled in Jamf on 2026-03-06 10:52:43.116000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 15:13:50.347000-06:00 for AW ID 54249. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,137 - INFO - 
+
+2026-03-06 16:00:31,137 - INFO - Working on computer C02FF6LEQ6L7...
+2026-03-06 16:00:31,138 - INFO - Computer C02FF6LEQ6L7 was enrolled in Jamf on 2026-03-06 10:47:42.282000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 17:04:41.413000-06:00 for AW ID 54260. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,138 - INFO - 
+
+2026-03-06 16:00:31,138 - INFO - Working on computer C02FF6LSQ6L7...
+2026-03-06 16:00:31,138 - INFO - Computer C02FF6LSQ6L7 was enrolled in Jamf on 2026-03-06 10:41:06.703000-07:00. This is greater than the AW enrollment datetime of 2024-08-12 16:53:23.010000-06:00 for AW ID 54256. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,138 - INFO - 
+
+2026-03-06 16:00:31,138 - INFO - Working on computer C02FK019Q05G...
+2026-03-06 16:00:31,138 - INFO - Computer C02FK019Q05G was enrolled in Jamf on 2026-03-06 10:35:29.089000-07:00. This is greater than the AW enrollment datetime of 2021-06-03 15:04:19.283000-06:00 for AW ID 54961. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,138 - INFO - 
+
+2026-03-06 16:00:31,138 - INFO - Working on computer C02FK009Q05G...
+2026-03-06 16:00:31,138 - INFO - Computer C02FK009Q05G was enrolled in Jamf on 2026-03-06 10:35:14.312000-07:00. This is greater than the AW enrollment datetime of 2021-06-02 14:24:26.133000-06:00 for AW ID 54923. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,138 - INFO - 
+
+2026-03-06 16:00:31,138 - INFO - Working on computer C02FK00MQ05G...
+2026-03-06 16:00:31,138 - INFO - Computer C02FK00MQ05G was enrolled in Jamf on 2026-03-06 10:32:23.749000-07:00. This is greater than the AW enrollment datetime of 2021-06-02 20:49:08.620000-06:00 for AW ID 54946. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,138 - INFO - 
+
+2026-03-06 16:00:31,138 - INFO - Working on computer C02HC00HQ6L6...
+2026-03-06 16:00:31,138 - INFO - Computer C02HC00HQ6L6 was enrolled in Jamf on 2026-03-06 10:31:03.150000-07:00. This is greater than the AW enrollment datetime of 2024-10-09 16:48:11.807000-06:00 for AW ID 70598. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,138 - INFO - 
+
+2026-03-06 16:00:31,138 - INFO - Working on computer C02FF6M1Q6L7...
+2026-03-06 16:00:31,138 - INFO - Computer C02FF6M1Q6L7 was enrolled in Jamf on 2026-03-06 10:17:42.735000-07:00. This is greater than the AW enrollment datetime of 2025-05-20 15:33:40.420000-06:00 for AW ID 54272. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,138 - INFO - 
+
+2026-03-06 16:00:31,138 - INFO - Working on computer C02FF6LGQ6L7...
+2026-03-06 16:00:31,139 - INFO - Computer C02FF6LGQ6L7 was enrolled in Jamf on 2026-03-06 10:13:38.226000-07:00. This is greater than the AW enrollment datetime of 2024-09-20 18:07:40.437000-06:00 for AW ID 54258. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,139 - INFO - 
+
+2026-03-06 16:00:31,139 - INFO - Working on computer C02FK00QQ05G...
+2026-03-06 16:00:31,139 - INFO - Computer C02FK00QQ05G was enrolled in Jamf on 2026-03-06 10:29:37.640000-07:00. This is greater than the AW enrollment datetime of 2021-06-03 21:04:42.997000-06:00 for AW ID 54996. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,139 - INFO - 
+
+2026-03-06 16:00:31,139 - INFO - Working on computer C02FF6LJQ6L7...
+2026-03-06 16:00:31,139 - INFO - Computer C02FF6LJQ6L7 was enrolled in Jamf on 2026-03-06 10:07:02.553000-07:00. This is greater than the AW enrollment datetime of 2021-05-05 16:45:53.433000-06:00 for AW ID 54228. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,139 - INFO - 
+
+2026-03-06 16:00:31,139 - INFO - Working on computer C1MNFG3VDTY3...
+2026-03-06 16:00:31,139 - INFO - Computer does not have a last enrollment datetime. Skipping.
+2026-03-06 16:00:31,139 - INFO - 
+
+2026-03-06 16:00:31,139 - INFO - Working on computer C02H500BQ6L6...
+2026-03-06 16:00:31,139 - INFO - Computer C02H500BQ6L6 was enrolled in Jamf on 2026-03-06 10:00:55.882000-07:00. This is greater than the AW enrollment datetime of 2023-05-24 17:29:12.233000-06:00 for AW ID 68362. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,139 - INFO - 
+
+2026-03-06 16:00:31,139 - INFO - Working on computer C02HC008Q6L6...
+2026-03-06 16:00:31,139 - INFO - Computer C02HC008Q6L6 was enrolled in Jamf on 2026-03-06 09:59:24.141000-07:00. This is greater than the AW enrollment datetime of 2024-10-09 15:34:12.677000-06:00 for AW ID 71179. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,139 - INFO - 
+
+2026-03-06 16:00:31,139 - INFO - Working on computer C02FF6M0Q6L7...
+2026-03-06 16:00:31,139 - INFO - Computer C02FF6M0Q6L7 was enrolled in Jamf on 2026-03-06 09:53:34.552000-07:00. This is greater than the AW enrollment datetime of 2021-05-06 15:13:33.423000-06:00 for AW ID 54248. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,139 - INFO - 
+
+2026-03-06 16:00:31,140 - INFO - Working on computer C02HC00GQ6L6...
+2026-03-06 16:00:31,140 - INFO - Computer C02HC00GQ6L6 was enrolled in Jamf on 2026-03-06 09:46:55.711000-07:00. This is greater than the AW enrollment datetime of 2025-09-22 14:51:06.950000-06:00 for AW ID 71174. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,140 - INFO - 
+
+2026-03-06 16:00:31,140 - INFO - Working on computer C02G90RUQ6L6...
+2026-03-06 16:00:31,140 - INFO - Computer C02G90RUQ6L6 was enrolled in Jamf on 2026-03-06 09:24:41.950000-07:00. This is greater than the AW enrollment datetime of 2024-06-28 18:04:14.820000-06:00 for AW ID 56531. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,140 - INFO - 
+
+2026-03-06 16:00:31,140 - INFO - Working on computer C02G90TAQ6L6...
+2026-03-06 16:00:31,140 - INFO - Computer C02G90TAQ6L6 was enrolled in Jamf on 2026-03-06 09:10:06.641000-07:00. This is greater than the AW enrollment datetime of 2024-07-01 17:34:30.933000-06:00 for AW ID 70738. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,140 - INFO - 
+
+2026-03-06 16:00:31,140 - INFO - Working on computer C02FC02VQ05G...
+2026-03-06 16:00:31,140 - INFO - Computer C02FC02VQ05G was enrolled in Jamf on 2026-03-05 14:58:51.689000-07:00. This is greater than the AW enrollment datetime of 2021-03-31 17:45:06.450000-06:00 for AW ID 53255. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,140 - INFO - 
+
+2026-03-06 16:00:31,140 - INFO - Working on computer C02FC02UQ05G...
+2026-03-06 16:00:31,140 - INFO - Computer C02FC02UQ05G was enrolled in Jamf on 2026-03-05 14:48:59.564000-07:00. This is greater than the AW enrollment datetime of 2024-08-09 14:38:01.450000-06:00 for AW ID 53260. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,140 - INFO - 
+
+2026-03-06 16:00:31,140 - INFO - Working on computer C02FC04BQ05G...
+2026-03-06 16:00:31,140 - INFO - Computer C02FC04BQ05G was enrolled in Jamf on 2026-03-05 14:47:50.859000-07:00. This is greater than the AW enrollment datetime of 2021-03-31 18:14:18.180000-06:00 for AW ID 53262. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,141 - INFO - 
+
+2026-03-06 16:00:31,141 - INFO - Working on computer C02FC035Q05G...
+2026-03-06 16:00:31,141 - INFO - Computer C02FC035Q05G was enrolled in Jamf on 2026-03-05 14:46:27.904000-07:00. This is greater than the AW enrollment datetime of 2022-06-27 18:28:30.660000-06:00 for AW ID 53257. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,141 - INFO - 
+
+2026-03-06 16:00:31,141 - INFO - Working on computer C02F900NQ6L6...
+2026-03-06 16:00:31,141 - INFO - Computer C02F900NQ6L6 was enrolled in Jamf on 2026-03-05 14:42:53.632000-07:00. This is greater than the AW enrollment datetime of 2021-04-30 18:54:17.450000-06:00 for AW ID 54134. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,141 - INFO - 
+
+2026-03-06 16:00:31,141 - INFO - Working on computer C02FC029Q05G...
+2026-03-06 16:00:31,141 - INFO - Computer C02FC029Q05G was enrolled in Jamf on 2026-03-05 14:03:16.121000-07:00. This is greater than the AW enrollment datetime of 2021-04-01 17:50:28.613000-06:00 for AW ID 53275. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,141 - INFO - 
+
+2026-03-06 16:00:31,141 - INFO - Working on computer C02FN0XTQ05G...
+2026-03-06 16:00:31,141 - INFO - Computer C02FN0XTQ05G was enrolled in Jamf on 2026-03-05 13:59:15.395000-07:00. This is greater than the AW enrollment datetime of 2024-11-20 18:15:27.283000-07:00 for AW ID 66541. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,141 - INFO - 
+
+2026-03-06 16:00:31,142 - INFO - Working on computer C02F900XQ6L6...
+2026-03-06 16:00:31,142 - INFO - Computer C02F900XQ6L6 was enrolled in Jamf on 2026-03-05 12:45:38.790000-07:00. This is greater than the AW enrollment datetime of 2021-03-02 21:14:29.560000-07:00 for AW ID 50955. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,142 - INFO - 
+
+2026-03-06 16:00:31,142 - INFO - Working on computer C02F900GQ6L6...
+2026-03-06 16:00:31,142 - INFO - Computer C02F900GQ6L6 was enrolled in Jamf on 2026-03-05 12:40:16.589000-07:00. This is greater than the AW enrollment datetime of 2025-09-15 18:02:09.310000-06:00 for AW ID 54124. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,142 - INFO - 
+
+2026-03-06 16:00:31,142 - INFO - Working on computer C02FC02XQ05G...
+2026-03-06 16:00:31,142 - INFO - Computer C02FC02XQ05G was enrolled in Jamf on 2026-03-05 12:30:00.401000-07:00. This is greater than the AW enrollment datetime of 2021-03-30 16:16:31.237000-06:00 for AW ID 51223. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,142 - INFO - 
+
+2026-03-06 16:00:31,142 - INFO - Working on computer C02F900DQ6L6...
+2026-03-06 16:00:31,142 - INFO - Computer C02F900DQ6L6 was enrolled in Jamf on 2026-03-05 12:28:42.400000-07:00. This is greater than the AW enrollment datetime of 2021-04-30 17:50:47.250000-06:00 for AW ID 54127. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,142 - INFO - 
+
+2026-03-06 16:00:31,142 - INFO - Working on computer C02H500EQ6L6...
+2026-03-06 16:00:31,142 - INFO - Computer C02H500EQ6L6 was enrolled in Jamf on 2026-03-05 12:22:10.451000-07:00. This is greater than the AW enrollment datetime of 2024-03-01 22:59:44.203000-07:00 for AW ID 61693. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,142 - INFO - 
+
+2026-03-06 16:00:31,142 - INFO - Working on computer C02F901CQ6L6...
+2026-03-06 16:00:31,142 - INFO - Computer C02F901CQ6L6 was enrolled in Jamf on 2026-03-05 12:17:28.611000-07:00. This is greater than the AW enrollment datetime of 2025-07-28 20:15:55.767000-06:00 for AW ID 54145. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,142 - INFO - 
+
+2026-03-06 16:00:31,142 - INFO - Working on computer C02FC03TQ05G...
+2026-03-06 16:00:31,142 - INFO - Computer C02FC03TQ05G was enrolled in Jamf on 2026-03-05 12:03:14.137000-07:00. This is greater than the AW enrollment datetime of 2021-04-01 14:56:35.853000-06:00 for AW ID 53269. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,143 - INFO - 
+
+2026-03-06 16:00:31,143 - INFO - Working on computer C02H56NTQ05G...
+2026-03-06 16:00:31,143 - INFO - Computer C02H56NTQ05G was enrolled in Jamf on 2026-03-05 11:55:30.174000-07:00. This is greater than the AW enrollment datetime of 2024-01-29 19:54:15.137000-07:00 for AW ID 64380. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,143 - INFO - 
+
+2026-03-06 16:00:31,143 - INFO - Working on computer C02FC024Q05G...
+2026-03-06 16:00:31,143 - INFO - Computer C02FC024Q05G was enrolled in Jamf on 2026-03-05 11:54:44.490000-07:00. This is greater than the AW enrollment datetime of 2021-03-09 21:08:59.797000-07:00 for AW ID 51016. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,143 - INFO - 
+
+2026-03-06 16:00:31,143 - INFO - Working on computer C02F900RQ6L6...
+2026-03-06 16:00:31,143 - INFO - Computer C02F900RQ6L6 was enrolled in Jamf on 2026-03-05 11:47:47.007000-07:00. This is greater than the AW enrollment datetime of 2025-02-28 18:10:32.777000-07:00 for AW ID 54138. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,143 - INFO - 
+
+2026-03-06 16:00:31,143 - INFO - Working on computer C02F9019Q6L6...
+2026-03-06 16:00:31,143 - INFO - Computer C02F9019Q6L6 was enrolled in Jamf on 2026-03-05 11:46:02.820000-07:00. This is greater than the AW enrollment datetime of 2021-04-30 18:51:02.067000-06:00 for AW ID 54132. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,143 - INFO - 
+
+2026-03-06 16:00:31,143 - INFO - Working on computer C02F900QQ6L6...
+2026-03-06 16:00:31,143 - INFO - Computer C02F900QQ6L6 was enrolled in Jamf on 2026-03-05 11:37:02.677000-07:00. This is greater than the AW enrollment datetime of 2021-04-30 21:51:40.160000-06:00 for AW ID 54154. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,143 - INFO - 
+
+2026-03-06 16:00:31,143 - INFO - Working on computer C02F900KQ6L6...
+2026-03-06 16:00:31,143 - INFO - Computer C02F900KQ6L6 was enrolled in Jamf on 2026-03-05 11:34:43.927000-07:00. This is greater than the AW enrollment datetime of 2025-03-27 19:59:22.217000-06:00 for AW ID 54141. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,143 - INFO - 
+
+2026-03-06 16:00:31,143 - INFO - Working on computer C02F9016Q6L6...
+2026-03-06 16:00:31,143 - INFO - Computer C02F9016Q6L6 was enrolled in Jamf on 2026-03-05 11:20:01.093000-07:00. This is greater than the AW enrollment datetime of 2021-04-06 15:55:06.220000-06:00 for AW ID 53317. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,143 - INFO - 
+
+2026-03-06 16:00:31,143 - INFO - Working on computer C02F900JQ6L6...
+2026-03-06 16:00:31,144 - INFO - Computer C02F900JQ6L6 was enrolled in Jamf on 2026-03-05 11:17:11.847000-07:00. This is greater than the AW enrollment datetime of 2025-02-28 21:28:11.997000-07:00 for AW ID 54142. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,144 - INFO - 
+
+2026-03-06 16:00:31,144 - INFO - Working on computer C02F900CQ6L6...
+2026-03-06 16:00:31,144 - INFO - Computer C02F900CQ6L6 was enrolled in Jamf on 2026-03-05 11:10:45.906000-07:00. This is greater than the AW enrollment datetime of 2021-04-30 18:25:50.607000-06:00 for AW ID 54129. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,144 - INFO - 
+
+2026-03-06 16:00:31,144 - INFO - Working on computer C02F900HQ6L6...
+2026-03-06 16:00:31,144 - INFO - Computer C02F900HQ6L6 was enrolled in Jamf on 2026-03-05 11:07:06.346000-07:00. This is greater than the AW enrollment datetime of 2025-03-12 17:27:56.407000-06:00 for AW ID 54198. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,144 - INFO - 
+
+2026-03-06 16:00:31,144 - INFO - Working on computer C02F900MQ6L6...
+2026-03-06 16:00:31,144 - INFO - Computer C02F900MQ6L6 was enrolled in Jamf on 2026-03-05 11:05:59.318000-07:00. This is greater than the AW enrollment datetime of 2025-03-27 16:20:18.570000-06:00 for AW ID 54153. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,144 - INFO - 
+
+2026-03-06 16:00:31,144 - INFO - Working on computer C02F900YQ6L6...
+2026-03-06 16:00:31,144 - INFO - Computer C02F900YQ6L6 was enrolled in Jamf on 2026-03-05 11:05:51.807000-07:00. This is greater than the AW enrollment datetime of 2025-08-04 19:21:28.103000-06:00 for AW ID 54151. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,144 - INFO - 
+
+2026-03-06 16:00:31,144 - INFO - Working on computer C02FC042Q05G...
+2026-03-06 16:00:31,144 - INFO - Computer C02FC042Q05G was enrolled in Jamf on 2026-03-05 11:04:45.740000-07:00. This is greater than the AW enrollment datetime of 2021-04-01 16:06:26.157000-06:00 for AW ID 53270. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,144 - INFO - 
+
+2026-03-06 16:00:31,144 - INFO - Working on computer C02F901FQ6L6...
+2026-03-06 16:00:31,144 - INFO - Computer C02F901FQ6L6 was enrolled in Jamf on 2026-03-05 11:02:26.816000-07:00. This is greater than the AW enrollment datetime of 2021-04-30 20:28:56.263000-06:00 for AW ID 54139. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,144 - INFO - 
+
+2026-03-06 16:00:31,144 - INFO - Working on computer C02FC03GQ05G...
+2026-03-06 16:00:31,144 - INFO - Computer C02FC03GQ05G was enrolled in Jamf on 2026-03-05 11:01:18.804000-07:00. This is greater than the AW enrollment datetime of 2021-03-30 18:37:31.620000-06:00 for AW ID 53230. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,145 - INFO - 
+
+2026-03-06 16:00:31,145 - INFO - Working on computer C02FC03VQ05G...
+2026-03-06 16:00:31,145 - INFO - Computer C02FC03VQ05G was enrolled in Jamf on 2026-03-05 10:59:39.195000-07:00. This is greater than the AW enrollment datetime of 2021-03-30 17:53:36.240000-06:00 for AW ID 53227. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,145 - INFO - 
+
+2026-03-06 16:00:31,145 - INFO - Working on computer C02FC02LQ05G...
+2026-03-06 16:00:31,145 - INFO - Computer C02FC02LQ05G was enrolled in Jamf on 2026-03-05 10:56:53.703000-07:00. This is greater than the AW enrollment datetime of 2025-10-22 13:39:20.890000-06:00 for AW ID 53224. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,145 - INFO - 
+
+2026-03-06 16:00:31,145 - INFO - Working on computer C02F900BQ6L6...
+2026-03-06 16:00:31,145 - INFO - Computer C02F900BQ6L6 was enrolled in Jamf on 2026-03-05 10:54:24.025000-07:00. This is greater than the AW enrollment datetime of 2025-03-26 19:05:55.733000-06:00 for AW ID 54192. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,145 - INFO - 
+
+2026-03-06 16:00:31,145 - INFO - Working on computer C02FC020Q05G...
+2026-03-06 16:00:31,145 - INFO - Computer C02FC020Q05G was enrolled in Jamf on 2026-03-05 10:53:23.451000-07:00. This is greater than the AW enrollment datetime of 2021-04-06 16:15:41.793000-06:00 for AW ID 53318. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,145 - INFO - 
+
+2026-03-06 16:00:31,145 - INFO - Working on computer C02FC03DQ05G...
+2026-03-06 16:00:31,145 - INFO - Computer C02FC03DQ05G was enrolled in Jamf on 2026-03-05 10:42:54.224000-07:00. This is greater than the AW enrollment datetime of 2021-04-01 16:54:27.450000-06:00 for AW ID 53272. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,145 - INFO - 
+
+2026-03-06 16:00:31,145 - INFO - Working on computer C02F900EQ6L6...
+2026-03-06 16:00:31,145 - INFO - Computer C02F900EQ6L6 was enrolled in Jamf on 2026-03-05 10:39:41.851000-07:00. This is greater than the AW enrollment datetime of 2025-03-31 17:24:17.530000-06:00 for AW ID 54144. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,145 - INFO - 
+
+2026-03-06 16:00:31,145 - INFO - Working on computer C02H37N8Q6L7...
+2026-03-06 16:00:31,145 - INFO - Computer C02H37N8Q6L7 was enrolled in Jamf on 2026-03-05 10:00:49.770000-07:00. This is greater than the AW enrollment datetime of 2022-03-04 21:59:21.403000-07:00 for AW ID 59233. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,146 - INFO - 
+
+2026-03-06 16:00:31,146 - INFO - Working on computer H4THD065Q6X2...
+2026-03-06 16:00:31,146 - INFO - Computer H4THD065Q6X2 was enrolled in Jamf on 2026-03-05 10:00:36.783000-07:00. This is greater than the AW enrollment datetime of 2022-08-04 19:38:24.717000-06:00 for AW ID 66211. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,146 - INFO - 
+
+2026-03-06 16:00:31,146 - INFO - Working on computer C02F700QQ6L6...
+2026-03-06 16:00:31,146 - INFO - Computer C02F700QQ6L6 was enrolled in Jamf on 2026-03-05 09:53:39.959000-07:00. This is greater than the AW enrollment datetime of 2021-04-02 11:17:55.927000-06:00 for AW ID 51177. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,146 - INFO - 
+
+2026-03-06 16:00:31,146 - INFO - Working on computer H4TJ51CVQ6X2...
+2026-03-06 16:00:31,146 - INFO - Computer H4TJ51CVQ6X2 was enrolled in Jamf on 2026-03-05 09:05:24.169000-07:00. This is greater than the AW enrollment datetime of 2024-11-19 20:54:25.073000-07:00 for AW ID 67410. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,146 - INFO - 
+
+2026-03-06 16:00:31,146 - INFO - Working on computer H4THF04FQ6X2...
+2026-03-06 16:00:31,146 - INFO - Computer H4THF04FQ6X2 was enrolled in Jamf on 2026-03-05 08:42:45.225000-07:00. This is greater than the AW enrollment datetime of 2022-11-07 18:26:56.080000-07:00 for AW ID 67407. Adding to computers_to_delete_array.
+2026-03-06 16:00:31,146 - INFO - 
+
+2026-03-06 16:00:31,146 - INFO - Working on computer FVFY80ZVHV2D...
+2026-03-06 16:00:31,146 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,146 - INFO - 
+
+2026-03-06 16:00:31,146 - INFO - Working on computer D25XF01FJ1GG...
+2026-03-06 16:00:31,146 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer C02FK012Q05G...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer C02H80EAQ05G...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer H4THF04PQ6X2...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer H4THF04TQ6X2...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer H4TJ51CUQ6X2...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer H4THF04VQ6X2...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer H4THF04MQ6X2...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer C02HC002Q6L6...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer H4THF04KQ6X2...
+2026-03-06 16:00:31,147 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,147 - INFO - 
+
+2026-03-06 16:00:31,147 - INFO - Working on computer H4THF04HQ6X2...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer FVFJ1005Q6L6...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02FGHRUQ6L7...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02FF02GQ6L6...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02FF022Q6L6...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02FF00GQ6L6...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02FGHPDQ6L7...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02FF023Q6L6...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02FF02SQ6L6...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02HC00DQ6L6...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,148 - INFO - Working on computer C02FGHPAQ6L7...
+2026-03-06 16:00:31,148 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,148 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FGHPQQ6L7...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FF02MQ6L6...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02H56NUQ05G...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FF02JQ6L6...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FN0Y1Q05G...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FF009Q6L6...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FK3ATQ6L7...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FF01EQ6L6...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FF02HQ6L6...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,149 - INFO - 
+
+2026-03-06 16:00:31,149 - INFO - Working on computer C02FF01XQ6L6...
+2026-03-06 16:00:31,149 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FF01QQ6L6...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FGHR8Q6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FGHP3Q6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FGHS5Q6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FGHNVQ6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FGHQ9Q6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FGHP1Q6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FGHPJQ6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02HF6MXQ6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02HF6MYQ6L7...
+2026-03-06 16:00:31,150 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,150 - INFO - 
+
+2026-03-06 16:00:31,150 - INFO - Working on computer C02FGHQ5Q6L7...
+2026-03-06 16:00:31,151 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,151 - INFO - 
+
+2026-03-06 16:00:31,151 - INFO - Working on computer C02H90ALQ6L6...
+2026-03-06 16:00:31,151 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,151 - INFO - 
+
+2026-03-06 16:00:31,151 - INFO - Working on computer C02H85R5Q6L7...
+2026-03-06 16:00:31,151 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,151 - INFO - 
+
+2026-03-06 16:00:31,151 - INFO - Working on computer C02F76GSQ6L7...
+2026-03-06 16:00:31,151 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,151 - INFO - 
+
+2026-03-06 16:00:31,151 - INFO - Working on computer C02FC04VQ05G...
+2026-03-06 16:00:31,151 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,151 - INFO - 
+
+2026-03-06 16:00:31,151 - INFO - Working on computer C02FF6MVQ6L7...
+2026-03-06 16:00:31,151 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,151 - INFO - 
+
+2026-03-06 16:00:31,151 - INFO - Working on computer C02FN0Y0Q05G...
+2026-03-06 16:00:31,151 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,151 - INFO - 
+
+2026-03-06 16:00:31,151 - INFO - Working on computer C02FC04FQ05G...
+2026-03-06 16:00:31,151 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02FC03YQ05G...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02CV0TGP3Y1...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02FK014Q05G...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02H500AQ6L6...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02H5006Q6L6...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02H500DQ6L6...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02H5009Q6L6...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02H5002Q6L6...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02FN0WXQ05G...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02H5007Q6L6...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,152 - INFO - 
+
+2026-03-06 16:00:31,152 - INFO - Working on computer C02FC03JQ05G...
+2026-03-06 16:00:31,152 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer PJYFPKG3JF...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FM1HJQ6L7...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FK3BDQ6L7...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FK3BSQ6L7...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FG00PQ6L6...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02H56NNQ05G...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FG00QQ6L6...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02H56P0Q05G...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FG01CQ6L6...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FG006Q6L6...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FG008Q6L6...
+2026-03-06 16:00:31,153 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,153 - INFO - 
+
+2026-03-06 16:00:31,153 - INFO - Working on computer C02FG00EQ6L6...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer C02FG019Q6L6...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer C02HC7LQQ05G...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer C02FF007Q6L6...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer C02FG014Q6L6...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer C02FG01DQ6L6...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer C02FF00RQ6L6...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer C02FG011Q6L6...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer C02FGHQMQ6L7...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer H4TFN00S0D1R...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,154 - INFO - Working on computer H4TGV0B8Q6X2...
+2026-03-06 16:00:31,154 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,154 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer H4TGV0BMQ6X2...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer H4TGV0BZQ6X2...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer H4TGV0B4Q6X2...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer PTWYJKX3WR...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer C02FG00VQ6L6...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer C02FF020Q6L6...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer C02FG002Q6L6...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer C02FG01GQ6L6...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer C02FG012Q6L6...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer C02FG00HQ6L6...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,155 - INFO - 
+
+2026-03-06 16:00:31,155 - INFO - Working on computer C02FG016Q6L6...
+2026-03-06 16:00:31,155 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer C02FG00JQ6L6...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer C02FF01RQ6L6...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer C02FG00WQ6L6...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer C02FG007Q6L6...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer C02FG00GQ6L6...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer C02FG00BQ6L6...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer H4TGV0BPQ6X2...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer H4TGV0C1Q6X2...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer H4TGV0B6Q6X2...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer H4TGV0BDQ6X2...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer H4TGV0B0Q6X2...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer H4TGV0BVQ6X2...
+2026-03-06 16:00:31,156 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,156 - INFO - 
+
+2026-03-06 16:00:31,156 - INFO - Working on computer C02FF01GQ6L6...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer H4TGV0BEQ6X2...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02FF02TQ6L6...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02FC028Q05G...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02FG3NUQ05G...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02GG091Q6L6...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02HC7LMQ05G...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer H4TFD158PN78...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02FC3RAQ6L7...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02FG3N5Q05G...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02FG018Q6L6...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02FG004Q6L6...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02D8BXYML7H...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,157 - INFO - 
+
+2026-03-06 16:00:31,157 - INFO - Working on computer C02FG00YQ6L6...
+2026-03-06 16:00:31,157 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer C02FG00AQ6L6...
+2026-03-06 16:00:31,158 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer C02FG015Q6L6...
+2026-03-06 16:00:31,158 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer C02FG00FQ6L6...
+2026-03-06 16:00:31,158 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer FVFY36D2JK78...
+2026-03-06 16:00:31,158 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer C02CQMMPMD6M...
+2026-03-06 16:00:31,158 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer C02F76HEQ6L7...
+2026-03-06 16:00:31,158 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer C02F9002Q6L6...
+2026-03-06 16:00:31,158 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer C02F9007Q6L6...
+2026-03-06 16:00:31,158 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,158 - INFO - 
+
+2026-03-06 16:00:31,158 - INFO - Working on computer C02F901GQ6L6...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer C02F9014Q6L6...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer C02F901AQ6L6...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer C02FG017Q6L6...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer C02FF011Q6L6...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer H4TGV0BHQ6X2...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer H4TGV0AUQ6X2...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer H4TGV0APQ6X2...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer H4TGV0BJQ6X2...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer C02FG003Q6L6...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer C02F900ZQ6L6...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer H4TGV0AYQ6X2...
+2026-03-06 16:00:31,159 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,159 - INFO - 
+
+2026-03-06 16:00:31,159 - INFO - Working on computer C02F901HQ6L6...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer C02FF6LXQ6L7...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0BQQ6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0C0Q6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0B5Q6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0ATQ6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0BXQ6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0ASQ6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer C02FC009Q6L6...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0AZQ6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0BLQ6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0BWQ6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,160 - INFO - Working on computer H4TGV0BFQ6X2...
+2026-03-06 16:00:31,160 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,160 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TGV0B7Q6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TGV0B1Q6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TGV0BCQ6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TGV0BBQ6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TGV0C2Q6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TGV0B3Q6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer C02F701BQ6L6...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer C02F7018Q6L6...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer C02F700GQ6L6...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer C02F701FQ6L6...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TH514YQ6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TH514VQ6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer H4TH514WQ6X2...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer C02F7012Q6L6...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,161 - INFO - 
+
+2026-03-06 16:00:31,161 - INFO - Working on computer C02F701SQ6L6...
+2026-03-06 16:00:31,161 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02F701DQ6L6...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02F701GQ6L6...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02F7010Q6L6...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02FC02RQ05G...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02F700MQ6L6...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C1ML8078DTY3...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02FG3NBQ05G...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02FGHP6Q6L7...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02FP44JMD6T...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02FN0XXQ05G...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02PJF65GFWM...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02FC03RQ05G...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02FG3NPQ05G...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02D8BY9ML7H...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02F700NQ6L6...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer C02DK00A0D1R...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,162 - INFO - 
+
+2026-03-06 16:00:31,162 - INFO - Working on computer H01520DEHPW...
+2026-03-06 16:00:31,162 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C1MKCEWTDTY3...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer D25XH085H7JY...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02FN0WVQ05G...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer H4THF04LQ6X2...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C1ML89HRDTY3...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02HQ00GQ6L7...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer FVFXH04JHV2D...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02FC030Q05G...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02FK3B6Q6L7...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02HC007Q6L6...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02HC004Q6L6...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer H4THF04AQ6X2...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02HC00EQ6L6...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02HC001Q6L6...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02FK3APQ6L7...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02FM1H8Q6L7...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,163 - INFO - 
+
+2026-03-06 16:00:31,163 - INFO - Working on computer C02FG3NXQ05G...
+2026-03-06 16:00:31,163 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C1MKDF5WDTY3...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02SW0BLGL28...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02F9009Q6L6...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer FVFDC01UJ1WK...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer FVFD9CTHJ1WK...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02LVM0QF5V8...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02H70KFQ05G...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02FGHPVQ6L7...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02FG01BQ6L6...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02H579YQ6L7...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02FC3RGQ6L7...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02FC5CRMD6M...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer C02FC4A8MD6M...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer PK0WDD9VYC...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,164 - INFO - 
+
+2026-03-06 16:00:31,164 - INFO - Working on computer PWQJCD7Q6P...
+2026-03-06 16:00:31,164 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer PN7YV0T96J...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C02FC5B4MD6M...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer PM2T9K2NM0...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer PNYG95F6F4...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer PMQ9F2Y6JR...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C02FD3VMQ05G...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C02F701TQ6L6...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer FVFXH076HV2D...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C1MR104MF4J2...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C02F7008Q6L6...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C1MR100SF4J2...
+2026-03-06 16:00:31,165 - INFO - Computer does not have a last enrollment datetime. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer FVFXH07AHV2D...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C02FGHPPQ6L7...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C02FF01ZQ6L6...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C02GJC9SQ6L7...
+2026-03-06 16:00:31,165 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,165 - INFO - 
+
+2026-03-06 16:00:31,165 - INFO - Working on computer C02FQ08YMD6T...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C1MTQ0ATJ1WL...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer D25NF04TFY0T...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer H12C6HQ8JV40...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer H4TFN00A0D1R...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C02H5004Q6L6...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C07TN0L6G1J2...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer CPWL9A44DTY3...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C02FGHRXQ6L7...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C02GN00AQ6L6...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C02FM1HGQ6L7...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C02FK3AVQ6L7...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C1MLD6DNDTY3...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C02LJ0VNFFYV...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C02G90S1Q6L6...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer H4TFN00V0D1R...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer C02FK3BKQ6L7...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,166 - INFO - 
+
+2026-03-06 16:00:31,166 - INFO - Working on computer KCWV920VFG...
+2026-03-06 16:00:31,166 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer FVFCK1Y4L412...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TFN0050D1R...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer C02FK3ADQ6L7...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer C02FG00TQ6L6...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0CHQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TFN00Q0D1R...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0CBQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0B9Q6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0B2Q6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0BYQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0BUQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0BAQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0CEQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0C4Q6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0CDQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0CGQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0AVQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,167 - INFO - 
+
+2026-03-06 16:00:31,167 - INFO - Working on computer H4TGV0CJQ6X2...
+2026-03-06 16:00:31,167 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0BNQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0CNQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0BTQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0AWQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0ARQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0BGQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0C8Q6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0C6Q6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0CCQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer C02FGHPKQ6L7...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0BKQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0AQQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0CFQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0CKQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0C5Q6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer C02FK3AJQ6L7...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0BRQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TGV0CAQ6X2...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,168 - INFO - Working on computer H4TFN0070D1R...
+2026-03-06 16:00:31,168 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,168 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer H4TFN0090D1R...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer H4TGV0AXQ6X2...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer H4TGV0CMQ6X2...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer H4TGV0CLQ6X2...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C1MKCPG6DTY3...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C02FN0Y3Q05G...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C1ML89ETDTY3...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer H4TFN0060D1R...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer H4TGV0C7Q6X2...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C02QJ0BVGL28...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C1MLGFDSDTY3...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C02C8007PQVJ...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C02LM0NGFFYV...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer FVFCL5N1J1WK...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer D25WF004H7JY...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C02FC01QQ05G...
+2026-03-06 16:00:31,169 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,169 - INFO - 
+
+2026-03-06 16:00:31,169 - INFO - Working on computer C1MVW6WAJ1WK...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C1ML8JSCDTY3...
+2026-03-06 16:00:31,170 - INFO - Computer does not have a last enrollment datetime. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C02FF6LUQ6L7...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C02FGHQGQ6L7...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C1MLD0AJDTY3...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer D25NG0BGFY0T...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C02F9018Q6L6...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C02FQ003Q6L6...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C02QJ090GL28...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer D25NF1VYFY0T...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer FVFZR2T5L412...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C02G90TBQ6L6...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C02G90RRQ6L6...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer F71FVXDN2J...
+2026-03-06 16:00:31,170 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,170 - INFO - 
+
+2026-03-06 16:00:31,170 - INFO - Working on computer C02F9006Q6L6...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer C02F600PQ6L6...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer F73T5VF7CH...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer C02NFG0ZG083...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer F7DXC3VK4T...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer F72VC49JK6...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer DH4JL4V6RF...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer C02F700DQ6L6...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer LMWQF46P9K...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer D76GGXK94V...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer MYQP994L5G...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer C1MVW6SEJ1WK...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer LY72354LV9...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer L1PG919TL6...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer H9QQKXM02L...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer F34M6YW13X...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer LP7102VX11...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer FLXDXMGG4F...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer LK7TT2JQD4...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer M2431C7NWX...
+2026-03-06 16:00:31,171 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,171 - INFO - 
+
+2026-03-06 16:00:31,171 - INFO - Working on computer JT9PH9YFQR...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer H3JW19443N...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer HHGYX3JXR2...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer C1MVW6RHJ1WK...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer C02F600MQ6L6...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer LQHDPHXCK9...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer M121251FCW...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer GTXKHMXG4R...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer GVW200709F...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer HXLHVH214M...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer C20WPWM0GT...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer M7KW6CLWR9...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer MVFX1XWWT2...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer LW0JKP433K...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer G2H7Y34FM4...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer LMXW67NH6V...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer JVFMKGXVFR...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer LT9FJY450Y...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer MY29XQKV6X...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,172 - INFO - Working on computer JPM932LR1H...
+2026-03-06 16:00:31,172 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,172 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer CFMW427K5F...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C1MVW6QVJ1WK...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FC034Q05G...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C1MSWN7HH3QD...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer J6N65LFJ03...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FG001Q6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer JYFYH2Q2ML...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FF02RQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FF018Q6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FF02DQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FG00ZQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FF005Q6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FG00CQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FG01FQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FF02BQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02F702AQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C1MVW6UEJ1WK...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FF00QQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FF02UQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,173 - INFO - Working on computer C02FF00JQ6L6...
+2026-03-06 16:00:31,173 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,173 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FG00RQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FG00UQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF015Q6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02DC14EP3Y1...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF01AQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF00HQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02F7007Q6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF001Q6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF00BQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FG01EQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF00KQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF02PQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FG013Q6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF00LQ6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer C02FF010Q6L6...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,174 - INFO - Working on computer H4THD066Q6X2...
+2026-03-06 16:00:31,174 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,174 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer J292009WWY...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer H4TH514XQ6X2...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer C02D5JWDML7H...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer C02FQ001MD6M...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer C02F900WQ6L6...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer J9M2VJQTVJ...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer CYWQV4DXFN...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer C02FK011Q05G...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer F39GQDXT2X...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer FVFCK1XXL412...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,175 - INFO - 
+
+2026-03-06 16:00:31,175 - INFO - Working on computer FVFDLPXGMNHR...
+2026-03-06 16:00:31,175 - INFO - Computer was not found in AW. Skipping.
+2026-03-06 16:00:31,176 - INFO - Computers to delete: 79
+2026-03-06 16:00:31,176 - INFO - 
+
+2026-03-06 16:00:31,176 - INFO - Asking for user confirmation before deleting computers...
+2026-03-06 16:01:00,463 - INFO - User chose to proceed with deleting computers from AW.
+2026-03-06 16:01:00,464 - INFO - 
+
+2026-03-06 16:01:00,464 - INFO - Deleting computer C02G90U6Q6L6, ID 56585 from Airwatch...
+2026-03-06 16:01:02,424 - INFO - Response code: 200
+2026-03-06 16:01:02,424 - INFO - 
+
+2026-03-06 16:01:02,424 - INFO - Deleting computer C02G90T1Q6L6, ID 56598 from Airwatch...
+2026-03-06 16:01:04,447 - INFO - Response code: 200
+2026-03-06 16:01:04,447 - INFO - 
+
+2026-03-06 16:01:04,447 - INFO - Deleting computer C02FF6NDQ6L7, ID 54225 from Airwatch...
+2026-03-06 16:01:06,442 - INFO - Response code: 200
+2026-03-06 16:01:06,442 - INFO - 
+
+2026-03-06 16:01:06,442 - INFO - Deleting computer C02HC00AQ6L6, ID 70655 from Airwatch...
+2026-03-06 16:01:08,327 - INFO - Response code: 200
+2026-03-06 16:01:08,327 - INFO - 
+
+2026-03-06 16:01:08,327 - INFO - Deleting computer C02FGHQ1Q6L7, ID 54268 from Airwatch...
+2026-03-06 16:01:10,425 - INFO - Response code: 200
+2026-03-06 16:01:10,425 - INFO - 
+
+2026-03-06 16:01:10,425 - INFO - Deleting computer C02FF6MLQ6L7, ID 54247 from Airwatch...
+2026-03-06 16:01:12,479 - INFO - Response code: 200
+2026-03-06 16:01:12,479 - INFO - 
+
+2026-03-06 16:01:12,479 - INFO - Deleting computer C02GN12GQ05G, ID 67644 from Airwatch...
+2026-03-06 16:01:14,449 - INFO - Response code: 200
+2026-03-06 16:01:14,449 - INFO - 
+
+2026-03-06 16:01:14,449 - INFO - Deleting computer C02FF6NWQ6L7, ID 54241 from Airwatch...
+2026-03-06 16:01:16,471 - INFO - Response code: 200
+2026-03-06 16:01:16,472 - INFO - 
+
+2026-03-06 16:01:16,472 - INFO - Deleting computer C02FK010Q05G, ID 54931 from Airwatch...
+2026-03-06 16:01:18,449 - INFO - Response code: 200
+2026-03-06 16:01:18,449 - INFO - 
+
+2026-03-06 16:01:18,449 - INFO - Deleting computer C02FF6LWQ6L7, ID 54269 from Airwatch...
+2026-03-06 16:01:20,420 - INFO - Response code: 200
+2026-03-06 16:01:20,421 - INFO - 
+
+2026-03-06 16:01:20,421 - INFO - Deleting computer C02FF6LQQ6L7, ID 54261 from Airwatch...
+2026-03-06 16:01:22,446 - INFO - Response code: 200
+2026-03-06 16:01:22,447 - INFO - 
+
+2026-03-06 16:01:22,447 - INFO - Deleting computer C02FF6LZQ6L7, ID 70360 from Airwatch...
+2026-03-06 16:01:24,365 - INFO - Response code: 200
+2026-03-06 16:01:24,366 - INFO - 
+
+2026-03-06 16:01:24,366 - INFO - Deleting computer C02FF6LZQ6L7, ID 54263 from Airwatch...
+2026-03-06 16:01:26,394 - INFO - Response code: 200
+2026-03-06 16:01:26,394 - INFO - 
+
+2026-03-06 16:01:26,394 - INFO - Deleting computer C02HC005Q6L6, ID 71176 from Airwatch...
+2026-03-06 16:01:28,371 - INFO - Response code: 200
+2026-03-06 16:01:28,372 - INFO - 
+
+2026-03-06 16:01:28,372 - INFO - Deleting computer C02H70KGQ05G, ID 70905 from Airwatch...
+2026-03-06 16:01:30,279 - INFO - Response code: 200
+2026-03-06 16:01:30,279 - INFO - 
+
+2026-03-06 16:01:30,279 - INFO - Deleting computer C02FF6M2Q6L7, ID 54242 from Airwatch...
+2026-03-06 16:01:32,198 - INFO - Response code: 200
+2026-03-06 16:01:32,199 - INFO - 
+
+2026-03-06 16:01:32,199 - INFO - Deleting computer H4TG7176Q6X2, ID 56811 from Airwatch...
+2026-03-06 16:01:34,233 - INFO - Response code: 200
+2026-03-06 16:01:34,233 - INFO - 
+
+2026-03-06 16:01:34,233 - INFO - Deleting computer C02FK00AQ05G, ID 54987 from Airwatch...
+2026-03-06 16:01:36,341 - INFO - Response code: 200
+2026-03-06 16:01:36,341 - INFO - 
+
+2026-03-06 16:01:36,341 - INFO - Deleting computer C02FGHRRQ6L7, ID 54259 from Airwatch...
+2026-03-06 16:01:38,333 - INFO - Response code: 200
+2026-03-06 16:01:38,333 - INFO - 
+
+2026-03-06 16:01:38,333 - INFO - Deleting computer C02GN12JQ05G, ID 57294 from Airwatch...
+2026-03-06 16:01:40,269 - INFO - Response code: 200
+2026-03-06 16:01:40,270 - INFO - 
+
+2026-03-06 16:01:40,270 - INFO - Deleting computer C02FK00GQ05G, ID 54985 from Airwatch...
+2026-03-06 16:01:42,276 - INFO - Response code: 200
+2026-03-06 16:01:42,276 - INFO - 
+
+2026-03-06 16:01:42,276 - INFO - Deleting computer C02FF6P8Q6L7, ID 54246 from Airwatch...
+2026-03-06 16:01:44,277 - INFO - Response code: 200
+2026-03-06 16:01:44,277 - INFO - 
+
+2026-03-06 16:01:44,277 - INFO - Deleting computer C02FF6MRQ6L7, ID 54249 from Airwatch...
+2026-03-06 16:01:46,224 - INFO - Response code: 200
+2026-03-06 16:01:46,224 - INFO - 
+
+2026-03-06 16:01:46,224 - INFO - Deleting computer C02FF6LEQ6L7, ID 54260 from Airwatch...
+2026-03-06 16:01:48,244 - INFO - Response code: 200
+2026-03-06 16:01:48,244 - INFO - 
+
+2026-03-06 16:01:48,244 - INFO - Deleting computer C02FF6LSQ6L7, ID 54256 from Airwatch...
+2026-03-06 16:01:50,335 - INFO - Response code: 200
+2026-03-06 16:01:50,336 - INFO - 
+
+2026-03-06 16:01:50,336 - INFO - Deleting computer C02FK019Q05G, ID 54961 from Airwatch...
+2026-03-06 16:01:52,407 - INFO - Response code: 200
+2026-03-06 16:01:52,407 - INFO - 
+
+2026-03-06 16:01:52,407 - INFO - Deleting computer C02FK009Q05G, ID 54923 from Airwatch...
+2026-03-06 16:01:54,425 - INFO - Response code: 200
+2026-03-06 16:01:54,425 - INFO - 
+
+2026-03-06 16:01:54,425 - INFO - Deleting computer C02FK00MQ05G, ID 54946 from Airwatch...
+2026-03-06 16:01:56,503 - INFO - Response code: 200
+2026-03-06 16:01:56,503 - INFO - 
+
+2026-03-06 16:01:56,503 - INFO - Deleting computer C02HC00HQ6L6, ID 70598 from Airwatch...
+2026-03-06 16:01:58,456 - INFO - Response code: 200
+2026-03-06 16:01:58,456 - INFO - 
+
+2026-03-06 16:01:58,456 - INFO - Deleting computer C02FF6M1Q6L7, ID 54272 from Airwatch...
+2026-03-06 16:02:00,500 - INFO - Response code: 200
+2026-03-06 16:02:00,500 - INFO - 
+
+2026-03-06 16:02:00,500 - INFO - Deleting computer C02FF6LGQ6L7, ID 54258 from Airwatch...
+2026-03-06 16:02:02,560 - INFO - Response code: 200
+2026-03-06 16:02:02,560 - INFO - 
+
+2026-03-06 16:02:02,560 - INFO - Deleting computer C02FK00QQ05G, ID 54996 from Airwatch...
+2026-03-06 16:02:04,501 - INFO - Response code: 200
+2026-03-06 16:02:04,501 - INFO - 
+
+2026-03-06 16:02:04,501 - INFO - Deleting computer C02FF6LJQ6L7, ID 54228 from Airwatch...
+2026-03-06 16:02:06,497 - INFO - Response code: 200
+2026-03-06 16:02:06,498 - INFO - 
+
+2026-03-06 16:02:06,498 - INFO - Deleting computer C02H500BQ6L6, ID 68362 from Airwatch...
+2026-03-06 16:02:08,386 - INFO - Response code: 200
+2026-03-06 16:02:08,387 - INFO - 
+
+2026-03-06 16:02:08,387 - INFO - Deleting computer C02HC008Q6L6, ID 71179 from Airwatch...
+2026-03-06 16:02:10,352 - INFO - Response code: 200
+2026-03-06 16:02:10,353 - INFO - 
+
+2026-03-06 16:02:10,353 - INFO - Deleting computer C02FF6M0Q6L7, ID 54248 from Airwatch...
+2026-03-06 16:02:12,412 - INFO - Response code: 200
+2026-03-06 16:02:12,413 - INFO - 
+
+2026-03-06 16:02:12,413 - INFO - Deleting computer C02HC00GQ6L6, ID 71174 from Airwatch...
+2026-03-06 16:02:14,368 - INFO - Response code: 200
+2026-03-06 16:02:14,368 - INFO - 
+
+2026-03-06 16:02:14,368 - INFO - Deleting computer C02G90RUQ6L6, ID 56531 from Airwatch...
+2026-03-06 16:02:16,313 - INFO - Response code: 200
+2026-03-06 16:02:16,313 - INFO - 
+
+2026-03-06 16:02:16,313 - INFO - Deleting computer C02G90TAQ6L6, ID 70738 from Airwatch...
+2026-03-06 16:02:18,300 - INFO - Response code: 200
+2026-03-06 16:02:18,301 - INFO - 
+
+2026-03-06 16:02:18,301 - INFO - Deleting computer C02FC02VQ05G, ID 53255 from Airwatch...
+2026-03-06 16:02:20,374 - INFO - Response code: 200
+2026-03-06 16:02:20,374 - INFO - 
+
+2026-03-06 16:02:20,374 - INFO - Deleting computer C02FC02UQ05G, ID 53260 from Airwatch...
+2026-03-06 16:02:22,370 - INFO - Response code: 200
+2026-03-06 16:02:22,370 - INFO - 
+
+2026-03-06 16:02:22,370 - INFO - Deleting computer C02FC04BQ05G, ID 53262 from Airwatch...
+2026-03-06 16:02:24,555 - INFO - Response code: 200
+2026-03-06 16:02:24,555 - INFO - 
+
+2026-03-06 16:02:24,555 - INFO - Deleting computer C02FC035Q05G, ID 53257 from Airwatch...
+2026-03-06 16:02:26,696 - INFO - Response code: 200
+2026-03-06 16:02:26,697 - INFO - 
+
+2026-03-06 16:02:26,697 - INFO - Deleting computer C02F900NQ6L6, ID 54134 from Airwatch...
+2026-03-06 16:02:28,846 - INFO - Response code: 200
+2026-03-06 16:02:28,847 - INFO - 
+
+2026-03-06 16:02:28,847 - INFO - Deleting computer C02FC029Q05G, ID 53275 from Airwatch...
+2026-03-06 16:02:30,938 - INFO - Response code: 200
+2026-03-06 16:02:30,938 - INFO - 
+
+2026-03-06 16:02:30,938 - INFO - Deleting computer C02FN0XTQ05G, ID 66541 from Airwatch...
+2026-03-06 16:02:32,894 - INFO - Response code: 200
+2026-03-06 16:02:32,894 - INFO - 
+
+2026-03-06 16:02:32,895 - INFO - Deleting computer C02F900XQ6L6, ID 50955 from Airwatch...
+2026-03-06 16:02:34,975 - INFO - Response code: 200
+2026-03-06 16:02:34,975 - INFO - 
+
+2026-03-06 16:02:34,975 - INFO - Deleting computer C02F900GQ6L6, ID 54124 from Airwatch...
+2026-03-06 16:02:37,032 - INFO - Response code: 200
+2026-03-06 16:02:37,032 - INFO - 
+
+2026-03-06 16:02:37,032 - INFO - Deleting computer C02FC02XQ05G, ID 51223 from Airwatch...
+2026-03-06 16:02:39,214 - INFO - Response code: 200
+2026-03-06 16:02:39,214 - INFO - 
+
+2026-03-06 16:02:39,214 - INFO - Deleting computer C02F900DQ6L6, ID 54127 from Airwatch...
+2026-03-06 16:02:41,254 - INFO - Response code: 200
+2026-03-06 16:02:41,255 - INFO - 
+
+2026-03-06 16:02:41,255 - INFO - Deleting computer C02H500EQ6L6, ID 61693 from Airwatch...
+2026-03-06 16:02:43,361 - INFO - Response code: 200
+2026-03-06 16:02:43,361 - INFO - 
+
+2026-03-06 16:02:43,361 - INFO - Deleting computer C02F901CQ6L6, ID 54145 from Airwatch...
+2026-03-06 16:02:45,390 - INFO - Response code: 200
+2026-03-06 16:02:45,390 - INFO - 
+
+2026-03-06 16:02:45,390 - INFO - Deleting computer C02FC03TQ05G, ID 53269 from Airwatch...
+2026-03-06 16:02:47,285 - INFO - Response code: 200
+2026-03-06 16:02:47,285 - INFO - 
+
+2026-03-06 16:02:47,285 - INFO - Deleting computer C02H56NTQ05G, ID 64380 from Airwatch...
+2026-03-06 16:02:49,215 - INFO - Response code: 200
+2026-03-06 16:02:49,215 - INFO - 
+
+2026-03-06 16:02:49,215 - INFO - Deleting computer C02FC024Q05G, ID 51016 from Airwatch...
+2026-03-06 16:02:51,334 - INFO - Response code: 200
+2026-03-06 16:02:51,335 - INFO - 
+
+2026-03-06 16:02:51,335 - INFO - Deleting computer C02F900RQ6L6, ID 54138 from Airwatch...
+2026-03-06 16:02:53,334 - INFO - Response code: 200
+2026-03-06 16:02:53,335 - INFO - 
+
+2026-03-06 16:02:53,335 - INFO - Deleting computer C02F9019Q6L6, ID 54132 from Airwatch...
+2026-03-06 16:02:55,430 - INFO - Response code: 200
+2026-03-06 16:02:55,431 - INFO - 
+
+2026-03-06 16:02:55,431 - INFO - Deleting computer C02F900QQ6L6, ID 54154 from Airwatch...
+2026-03-06 16:02:57,522 - INFO - Response code: 200
+2026-03-06 16:02:57,522 - INFO - 
+
+2026-03-06 16:02:57,523 - INFO - Deleting computer C02F900KQ6L6, ID 54141 from Airwatch...
+2026-03-06 16:02:59,567 - INFO - Response code: 200
+2026-03-06 16:02:59,567 - INFO - 
+
+2026-03-06 16:02:59,567 - INFO - Deleting computer C02F9016Q6L6, ID 53317 from Airwatch...
+2026-03-06 16:03:01,615 - INFO - Response code: 200
+2026-03-06 16:03:01,616 - INFO - 
+
+2026-03-06 16:03:01,616 - INFO - Deleting computer C02F900JQ6L6, ID 54142 from Airwatch...
+2026-03-06 16:03:03,631 - INFO - Response code: 200
+2026-03-06 16:03:03,632 - INFO - 
+
+2026-03-06 16:03:03,632 - INFO - Deleting computer C02F900CQ6L6, ID 54129 from Airwatch...
+2026-03-06 16:03:05,780 - INFO - Response code: 200
+2026-03-06 16:03:05,780 - INFO - 
+
+2026-03-06 16:03:05,780 - INFO - Deleting computer C02F900HQ6L6, ID 54198 from Airwatch...
+2026-03-06 16:03:07,915 - INFO - Response code: 200
+2026-03-06 16:03:07,915 - INFO - 
+
+2026-03-06 16:03:07,915 - INFO - Deleting computer C02F900MQ6L6, ID 54153 from Airwatch...
+2026-03-06 16:03:09,959 - INFO - Response code: 200
+2026-03-06 16:03:09,959 - INFO - 
+
+2026-03-06 16:03:09,960 - INFO - Deleting computer C02F900YQ6L6, ID 54151 from Airwatch...
+2026-03-06 16:03:11,972 - INFO - Response code: 200
+2026-03-06 16:03:11,972 - INFO - 
+
+2026-03-06 16:03:11,972 - INFO - Deleting computer C02FC042Q05G, ID 53270 from Airwatch...
+2026-03-06 16:03:14,058 - INFO - Response code: 200
+2026-03-06 16:03:14,059 - INFO - 
+
+2026-03-06 16:03:14,059 - INFO - Deleting computer C02F901FQ6L6, ID 54139 from Airwatch...
+2026-03-06 16:03:16,054 - INFO - Response code: 200
+2026-03-06 16:03:16,054 - INFO - 
+
+2026-03-06 16:03:16,054 - INFO - Deleting computer C02FC03GQ05G, ID 53230 from Airwatch...
+2026-03-06 16:03:18,038 - INFO - Response code: 200
+2026-03-06 16:03:18,038 - INFO - 
+
+2026-03-06 16:03:18,038 - INFO - Deleting computer C02FC03VQ05G, ID 53227 from Airwatch...
+2026-03-06 16:03:20,044 - INFO - Response code: 200
+2026-03-06 16:03:20,044 - INFO - 
+
+2026-03-06 16:03:20,044 - INFO - Deleting computer C02FC02LQ05G, ID 53224 from Airwatch...
+2026-03-06 16:03:22,070 - INFO - Response code: 200
+2026-03-06 16:03:22,070 - INFO - 
+
+2026-03-06 16:03:22,070 - INFO - Deleting computer C02F900BQ6L6, ID 54192 from Airwatch...
+2026-03-06 16:03:24,130 - INFO - Response code: 200
+2026-03-06 16:03:24,131 - INFO - 
+
+2026-03-06 16:03:24,132 - INFO - Deleting computer C02FC020Q05G, ID 53318 from Airwatch...
+2026-03-06 16:03:26,197 - INFO - Response code: 200
+2026-03-06 16:03:26,198 - INFO - 
+
+2026-03-06 16:03:26,198 - INFO - Deleting computer C02FC03DQ05G, ID 53272 from Airwatch...
+2026-03-06 16:03:28,235 - INFO - Response code: 200
+2026-03-06 16:03:28,236 - INFO - 
+
+2026-03-06 16:03:28,236 - INFO - Deleting computer C02F900EQ6L6, ID 54144 from Airwatch...
+2026-03-06 16:03:30,281 - INFO - Response code: 200
+2026-03-06 16:03:30,281 - INFO - 
+
+2026-03-06 16:03:30,282 - INFO - Deleting computer C02H37N8Q6L7, ID 59233 from Airwatch...
+2026-03-06 16:03:32,393 - INFO - Response code: 200
+2026-03-06 16:03:32,394 - INFO - 
+
+2026-03-06 16:03:32,394 - INFO - Deleting computer H4THD065Q6X2, ID 66211 from Airwatch...
+2026-03-06 16:03:34,342 - INFO - Response code: 200
+2026-03-06 16:03:34,342 - INFO - 
+
+2026-03-06 16:03:34,342 - INFO - Deleting computer C02F700QQ6L6, ID 51177 from Airwatch...
+2026-03-06 16:03:36,356 - INFO - Response code: 200
+2026-03-06 16:03:36,356 - INFO - 
+
+2026-03-06 16:03:36,357 - INFO - Deleting computer H4TJ51CVQ6X2, ID 67410 from Airwatch...
+2026-03-06 16:03:38,258 - INFO - Response code: 200
+2026-03-06 16:03:38,259 - INFO - 
+
+2026-03-06 16:03:38,259 - INFO - Deleting computer H4THF04FQ6X2, ID 67407 from Airwatch...
+2026-03-06 16:03:40,230 - INFO - Response code: 200

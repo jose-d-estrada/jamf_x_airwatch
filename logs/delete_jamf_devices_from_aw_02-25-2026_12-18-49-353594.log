@@ -1,0 +1,1212 @@
+2026-02-25 12:18:49,354 - INFO - Getting Jamf API token...
+2026-02-25 12:18:49,984 - INFO - Getting computers from Jamf for page 0...
+2026-02-25 12:18:51,456 - INFO - Response code: 200
+2026-02-25 12:18:51,462 - INFO - total computers api: 296
+2026-02-25 12:18:51,462 - INFO - total computers array: 296
+2026-02-25 12:18:51,462 - INFO - Getting computers from AW for page 0...
+2026-02-25 12:18:51,776 - INFO - Response code: 200
+2026-02-25 12:18:51,790 - INFO - Getting computers from AW for page 1...
+2026-02-25 12:18:52,058 - INFO - Response code: 200
+2026-02-25 12:18:52,071 - INFO - Getting computers from AW for page 2...
+2026-02-25 12:18:52,320 - INFO - Response code: 200
+2026-02-25 12:18:52,332 - INFO - Getting computers from AW for page 3...
+2026-02-25 12:18:52,575 - INFO - Response code: 200
+2026-02-25 12:18:52,588 - INFO - Getting computers from AW for page 4...
+2026-02-25 12:18:52,839 - INFO - Response code: 200
+2026-02-25 12:18:52,850 - INFO - Getting computers from AW for page 5...
+2026-02-25 12:18:53,118 - INFO - Response code: 200
+2026-02-25 12:18:53,131 - INFO - Getting computers from AW for page 6...
+2026-02-25 12:18:53,381 - INFO - Response code: 200
+2026-02-25 12:18:53,394 - INFO - Getting computers from AW for page 7...
+2026-02-25 12:18:53,657 - INFO - Response code: 200
+2026-02-25 12:18:53,672 - INFO - Getting computers from AW for page 8...
+2026-02-25 12:18:53,933 - INFO - Response code: 200
+2026-02-25 12:18:53,948 - INFO - Getting computers from AW for page 9...
+2026-02-25 12:18:54,162 - INFO - Response code: 200
+2026-02-25 12:18:54,189 - INFO - total computers api: 4718
+2026-02-25 12:18:54,190 - INFO - total computers array: 4708
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FG3NUQ05G...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02GG091Q6L6...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02HC7LMQ05G...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer H4TFD158PN78...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FC3RAQ6L7...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FG3N5Q05G...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FG018Q6L6...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FG004Q6L6...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02D8BXYML7H...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FG00YQ6L6...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FG00AQ6L6...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FG015Q6L6...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer C02FG00FQ6L6...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,190 - INFO - 
+
+2026-02-25 12:18:54,190 - INFO - Working on computer FVFY36D2JK78...
+2026-02-25 12:18:54,190 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02CQMMPMD6M...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02F76HEQ6L7...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02F9002Q6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02F9007Q6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02F901GQ6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02F9014Q6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02F901AQ6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02FG017Q6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02FF011Q6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer H4TGV0BHQ6X2...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer H4TGV0AUQ6X2...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer H4TGV0APQ6X2...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer H4TGV0BJQ6X2...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02FG003Q6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer C02F900ZQ6L6...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,191 - INFO - Working on computer H4TGV0AYQ6X2...
+2026-02-25 12:18:54,191 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,191 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer C02F901HQ6L6...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer C02FF6LXQ6L7...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0BQQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0C0Q6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0B5Q6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0ATQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0BXQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0ASQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer C02FC009Q6L6...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0AZQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0BLQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0BWQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0BFQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0B7Q6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0B1Q6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0BCQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,192 - INFO - 
+
+2026-02-25 12:18:54,192 - INFO - Working on computer H4TGV0BBQ6X2...
+2026-02-25 12:18:54,192 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer H4TGV0C2Q6X2...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer H4TGV0B3Q6X2...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F701BQ6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F7018Q6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F700GQ6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F701FQ6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer H4TH514YQ6X2...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer H4TH514VQ6X2...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer H4TH514WQ6X2...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F7012Q6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F701SQ6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F701DQ6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F701GQ6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F7010Q6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02FC02RQ05G...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C02F700MQ6L6...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,193 - INFO - Working on computer C1ML8078DTY3...
+2026-02-25 12:18:54,193 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,193 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02FG3NBQ05G...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02FGHP6Q6L7...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02FP44JMD6T...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02FN0XXQ05G...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02PJF65GFWM...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02FC03RQ05G...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02FG3NPQ05G...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02D8BY9ML7H...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02F700NQ6L6...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02DK00A0D1R...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer H01520DEHPW...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C1MKCEWTDTY3...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer D25XH085H7JY...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C02FN0WVQ05G...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer H4THF04LQ6X2...
+2026-02-25 12:18:54,194 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,194 - INFO - 
+
+2026-02-25 12:18:54,194 - INFO - Working on computer C1ML89HRDTY3...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02HQ00GQ6L7...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer FVFXH04JHV2D...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02FC030Q05G...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02FK3B6Q6L7...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02HC007Q6L6...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02HC004Q6L6...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer H4THF04AQ6X2...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02HC00EQ6L6...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02HC001Q6L6...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02FK3APQ6L7...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02FM1H8Q6L7...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02FG3NXQ05G...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C1MKDF5WDTY3...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,195 - INFO - 
+
+2026-02-25 12:18:54,195 - INFO - Working on computer C02SW0BLGL28...
+2026-02-25 12:18:54,195 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02F9009Q6L6...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer FVFDC01UJ1WK...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer FVFD9CTHJ1WK...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02LVM0QF5V8...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02H70KFQ05G...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02FGHPVQ6L7...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02FG01BQ6L6...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02H579YQ6L7...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02FC3RGQ6L7...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02FC5CRMD6M...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02FC4A8MD6M...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer PK0WDD9VYC...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer PWQJCD7Q6P...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer PN7YV0T96J...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,196 - INFO - Working on computer C02FC5B4MD6M...
+2026-02-25 12:18:54,196 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,196 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer PM2T9K2NM0...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer PNYG95F6F4...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer PMQ9F2Y6JR...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C02FD3VMQ05G...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C02F701TQ6L6...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer FVFXH076HV2D...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C1MR104MF4J2...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C02F7008Q6L6...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C1MR100SF4J2...
+2026-02-25 12:18:54,197 - INFO - Computer does not have a last enrollment datetime. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer FVFXH07AHV2D...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C02FGHPPQ6L7...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C02FF01ZQ6L6...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C02GJC9SQ6L7...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C02FQ08YMD6T...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C1MTQ0ATJ1WL...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer D25NF04TFY0T...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer H12C6HQ8JV40...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer H4TFN00A0D1R...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C02H5004Q6L6...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,197 - INFO - Working on computer C07TN0L6G1J2...
+2026-02-25 12:18:54,197 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,197 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer CPWL9A44DTY3...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02FGHRXQ6L7...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02GN00AQ6L6...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02FM1HGQ6L7...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02FK3AVQ6L7...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C1MLD6DNDTY3...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02LJ0VNFFYV...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02G90S1Q6L6...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer H4TFN00V0D1R...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02FK3BKQ6L7...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer KCWV920VFG...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer FVFCK1Y4L412...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer H4TFN0050D1R...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02FK3ADQ6L7...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer C02FG00TQ6L6...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer H4TGV0CHQ6X2...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer H4TFN00Q0D1R...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer H4TGV0CBQ6X2...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer H4TGV0B9Q6X2...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,198 - INFO - 
+
+2026-02-25 12:18:54,198 - INFO - Working on computer H4TGV0B2Q6X2...
+2026-02-25 12:18:54,198 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0BYQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0BUQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0BAQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0CEQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0C4Q6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0CDQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0CGQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0AVQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0CJQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0BNQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0CNQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0BTQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0AWQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0ARQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0BGQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0C8Q6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0C6Q6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer H4TGV0CCQ6X2...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,199 - INFO - Working on computer C02FGHPKQ6L7...
+2026-02-25 12:18:54,199 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,199 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0BKQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0AQQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0CFQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0CKQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0C5Q6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer C02FK3AJQ6L7...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0BRQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0CAQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TFN0070D1R...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TFN0090D1R...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0AXQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0CMQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0CLQ6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer C1MKCPG6DTY3...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer C02FN0Y3Q05G...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer C1ML89ETDTY3...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TFN0060D1R...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer H4TGV0C7Q6X2...
+2026-02-25 12:18:54,200 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,200 - INFO - 
+
+2026-02-25 12:18:54,200 - INFO - Working on computer C02QJ0BVGL28...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C1MLGFDSDTY3...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02C8007PQVJ...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02LM0NGFFYV...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer FVFCL5N1J1WK...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer D25WF004H7JY...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02FC01QQ05G...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02F702PQ6L6...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C1MVW6WAJ1WK...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C1ML8JSCDTY3...
+2026-02-25 12:18:54,201 - INFO - Computer does not have a last enrollment datetime. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02FF6LUQ6L7...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02FGHQGQ6L7...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C1MLD0AJDTY3...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer D25NG0BGFY0T...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02F9018Q6L6...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02FQ003Q6L6...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02QJ090GL28...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer D25NF1VYFY0T...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer FVFZR2T5L412...
+2026-02-25 12:18:54,201 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,201 - INFO - 
+
+2026-02-25 12:18:54,201 - INFO - Working on computer C02G90TBQ6L6...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer C02G90RRQ6L6...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer F71FVXDN2J...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer C02F9006Q6L6...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer C02F600PQ6L6...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer F73T5VF7CH...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer C02NFG0ZG083...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer F7DXC3VK4T...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer F72VC49JK6...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer DH4JL4V6RF...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer C02F700DQ6L6...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer LMWQF46P9K...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer D76GGXK94V...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer MYQP994L5G...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer C1MVW6SEJ1WK...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer LY72354LV9...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer L1PG919TL6...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer H9QQKXM02L...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,202 - INFO - Working on computer F34M6YW13X...
+2026-02-25 12:18:54,202 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,202 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer LP7102VX11...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer FLXDXMGG4F...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer LK7TT2JQD4...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer M2431C7NWX...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer JT9PH9YFQR...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer H3JW19443N...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer HHGYX3JXR2...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer C1MVW6RHJ1WK...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer C02F600MQ6L6...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer LQHDPHXCK9...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer M121251FCW...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer GTXKHMXG4R...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer GVW200709F...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer HXLHVH214M...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer C20WPWM0GT...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer M7KW6CLWR9...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer MVFX1XWWT2...
+2026-02-25 12:18:54,203 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,203 - INFO - 
+
+2026-02-25 12:18:54,203 - INFO - Working on computer LW0JKP433K...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer G2H7Y34FM4...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer LMXW67NH6V...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer JVFMKGXVFR...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer LT9FJY450Y...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer MY29XQKV6X...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer JPM932LR1H...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer CFMW427K5F...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C1MVW6QVJ1WK...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FC034Q05G...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C1MSWN7HH3QD...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer J6N65LFJ03...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FG001Q6L6...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer JYFYH2Q2ML...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FF02RQ6L6...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FF018Q6L6...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FF02DQ6L6...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FG00ZQ6L6...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FF005Q6L6...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FG00CQ6L6...
+2026-02-25 12:18:54,204 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,204 - INFO - 
+
+2026-02-25 12:18:54,204 - INFO - Working on computer C02FG01FQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF02BQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02F702AQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C1MVW6UEJ1WK...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF00QQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF02UQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF00JQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FG00RQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FG00UQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF015Q6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02DC14EP3Y1...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF01AQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF00HQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02F7007Q6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF001Q6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF00BQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FG01EQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF00KQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FF02PQ6L6...
+2026-02-25 12:18:54,205 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,205 - INFO - 
+
+2026-02-25 12:18:54,205 - INFO - Working on computer C02FG013Q6L6...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer C02FF00LQ6L6...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer C02FF010Q6L6...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer C02XN0KJJG5M...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer H4THD066Q6X2...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer J292009WWY...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer H4TH514XQ6X2...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer C02D5JWDML7H...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer C02FQ001MD6M...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer C02F900WQ6L6...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer J9M2VJQTVJ...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer CYWQV4DXFN...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer C02FK011Q05G...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer F39GQDXT2X...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer FVFCK1XXL412...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,206 - INFO - 
+
+2026-02-25 12:18:54,206 - INFO - Working on computer FVFDLPXGMNHR...
+2026-02-25 12:18:54,206 - INFO - Computer was not found in AW. Skipping.
+2026-02-25 12:18:54,208 - INFO - No computers to delete from AW were found. Exiting.
