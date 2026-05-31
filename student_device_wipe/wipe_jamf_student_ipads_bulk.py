@@ -82,8 +82,8 @@ def check_token_expiration():
     elif token_expiration_epoch - time.time() <= 20:
         print("Token will expire in 20 seconds. Fetching new token...")
         get_access_token()
-    else:
-        print("Token is valid for 20 or more seconds.")
+    # else:
+    #     print("Token is valid for 20 or more seconds.")
    
 
 
@@ -259,7 +259,7 @@ def send_installed_apps_command(client_data):
 # Get current working directory and set logs directory
 cwd = os.getcwd()
 output_dir = create_directory(parent_dir=cwd, dir="student_ipads_2026")
-logs_dir = create_directory(parent_dir=cwd, dir="wipe_jamf_student_ipads_logs")
+logs_dir = create_directory(parent_dir=output_dir, dir="wipe_jamf_student_ipads_logs")
 
 # Get current date time and format it
 now = datetime.datetime.now()
@@ -274,7 +274,7 @@ logger.setLevel(logging.DEBUG)
 formatter = logging.Formatter('%(asctime)s - %(levelname)s - %(message)s')
 
 # Create a file handler to write logs to a file
-log_file_name = f"delete_jamf_devices_from_aw_{formatted_now}.log"
+log_file_name = f"student_device_wipe_{formatted_now}.log"
 log_file = os.path.join(logs_dir, log_file_name)
 file_handler = logging.FileHandler(log_file)
 file_handler.setLevel(logging.DEBUG)
@@ -308,7 +308,7 @@ student_devices = []
 
 get_all_devices_inventory_pages(
     page_count=page_count,
-    filter=student_ipad_filter,
+    filter=rts_filter,
     device_list=student_devices
 )
 
@@ -332,7 +332,7 @@ else:
     logger.info(f"Wipe sent CSV file does not exist. Creating file...")
     append_to_csv(
         file_path=csv_file,
-        data=["serialNumber", "deviceId", "managementId", "osVersion", "wipeType", "dateTimeWipeSent"]
+        data=["serialNumber", "deviceId", "managementId", "osVersion", "dateTimeWipeSent", "wipeCommandUuid"]
     )
 
 logger.info("\n")
@@ -341,8 +341,7 @@ for device in student_devices:
 
     if serial_number in wipe_sent:
         date_wipe_sent = wipe_sent[serial_number]["dateTimeWipeSent"]
-        wipe_type = wipe_sent[serial_number]["wipeType"]
-        logger.info(f"Device {serial_number} was sent {wipe_type} wipe on {date_wipe_sent}. Will not send wipe command.")
+        logger.info(f"Device {serial_number} was sent wipe on {date_wipe_sent}. Will not send wipe command.")
         continue
     logger.info(f"Device {serial_number} is enrolled and has not already been sent wipe command.")
     wipe_eligible_devices.append(device)
@@ -372,12 +371,15 @@ logger.info("User chose to proceed with sending Wipe command.")
 
 with wakepy.keep.presenting():
     # Send wipe command to enrolled devices
-    chunk_size = 250
+    chunk_size = 5
     rest_time = 600
 
     logger.info("\n")
     for i in range(0, wipe_eligible_device_count , chunk_size):
+        
+        csv_data = []
         client_data = []
+
         range_max = (i + chunk_size)
         if range_max > wipe_eligible_device_count:
             range_max = wipe_eligible_device_count 
@@ -391,7 +393,7 @@ with wakepy.keep.presenting():
             os_version = device["general"]["osVersion"]
             last_inventory_update = device["general"]["lastInventoryUpdateDate"]
 
-            logger.info(f"Adding device {serial_number}, {management_id} to list...")
+            logger.info(f"Adding device {serial_number}, {management_id} to list. Last inventory update {last_inventory_update}...")
 
             client_data.append(
                 {
@@ -399,40 +401,59 @@ with wakepy.keep.presenting():
                 }
             )
 
-            if (os_version.startswith("17.")) or os_version.startswith("18.") or os_version.startswith("26."):
-                logger.info(f"Device is running iPadOS {os_version} and is compatible with RTS.")
-                wipe_type = "RTS"
-            else:
-                logger.info(f"Device is running iPadOS {os_version} and is not compatible with RTS. Regular wipe will be sent instead.")
-                wipe_type = "Non-RTS"
+            # if (os_version.startswith("17.")) or os_version.startswith("18.") or os_version.startswith("26."):
+            #     logger.info(f"Device is running iPadOS {os_version} and is compatible with RTS.")
+            #     wipe_type = "RTS"
+            # else:
+            #     logger.info(f"Device is running iPadOS {os_version} and is not compatible with RTS. Regular wipe will be sent instead.")
+            #     wipe_type = "Non-RTS"
 
-            append_to_csv(
-                file_path=csv_file,
-                data=[
-                    serial_number,
-                    device_id,
-                    management_id,
-                    os_version,
-                    wipe_type,
-                    (datetime.datetime.now()).strftime("%Y-%m-%d %H:%M:%S"),
-                ]
+            # append_to_csv(
+            #     file_path=csv_file,
+            #     data=[
+            #         serial_number,
+            #         device_id,
+            #         management_id,
+            #         os_version,
+            #         wipe_type,
+            #         (datetime.datetime.now()).strftime("%Y-%m-%d %H:%M:%S"),
+            #     ]
+            # )
+
+            csv_data.append(
+                {
+                    "serialNumber": serial_number,
+                    "deviceId": device_id,
+                    "managementId": management_id,
+                    "osVersion": os_version,
+                    "dateTimeWipeSent": (datetime.datetime.now()).strftime("%Y-%m-%d %H:%M:%S")
+                }
             )
         
         # Append bogus data for the lulz
-        client_data.append(
-            {
-                "managementId": "5084fd30-3092-42db-9385-3565f0a52b4"
-            }
-        )
+        # client_data.append(
+        #     {
+        #         "managementId": "5084fd30-3092-42db-9385-3565f0a52b4"
+        #     }
+        # )
 
         # Send command to devices in list
         logger.info("Sending command to devices...")
-        response = send_installed_apps_command(
+        wipe_command_response = send_installed_apps_command(
             client_data=client_data
         )
 
-        print(response.status_code)
-        print(response.content)
+        if wipe_command_response.status_code != 201:
+            logger.error(f"Error {wipe_command_response.status_code} sendind wipe command. Error: {wipe_command_response.content}")
+            sys.exit(1)
+
+        wipe_command_results = wipe_command_response.json()
+        print(json.dumps(wipe_command_results,indent=4))
+
+        for i in range(0,len(csv_data)):
+            csv_data[i]["wipeCommandUuid"] = wipe_command_results[i]["id"]
+            print(csv_data[i])
+            append_to_csv(file_path=csv_file, data=csv_data[i].values())
 
         if range_max < wipe_eligible_device_count :
             logger.info(f"Sleeping {rest_time} seconds before moving on to next chunk...")
