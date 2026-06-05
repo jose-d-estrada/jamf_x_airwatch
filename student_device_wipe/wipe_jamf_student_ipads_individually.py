@@ -477,8 +477,8 @@ if wipe_eligible_device_count  == 0:
     sys.exit(0)
 
 # Define chunk size and rest time for wipe
-chunk_size = 100
-rest_time = 600
+chunk_size = 4000
+rest_time = 1800
 
 # Ask for user confirmation before proceeding
 print(f"WARNING: Wipe command will be sent to {wipe_eligible_device_count } devices. Chunk size: {chunk_size}, rest time: {rest_time}.")
